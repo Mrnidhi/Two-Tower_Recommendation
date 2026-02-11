@@ -1,0 +1,49 @@
+# Core ML
+torch
+scikit-learn
+xgboost
+lightgbm
+
+# ANN retrieval
+faiss-cpu
+annoy
+
+# Streaming
+kafka-python
+aiokafka
+
+# Data processing
+pandas
+numpy
+polars
+pyarrow
+
+# API
+fastapi
+uvicorn[standard]
+pydantic
+
+# Caching
+redis
+
+# Monitoring & logging
+prometheus-client
+mlflow
+loguru
+
+# Config
+pyyaml
+omegaconf
+
+# Deep learning extensions
+deepctr-torch
+
+# Utilities
+tqdm
+httpx
+requests
+
+# Testing
+pytest
+pytest-asyncio
+pytest-cov
