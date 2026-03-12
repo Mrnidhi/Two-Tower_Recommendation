@@ -1,7 +1,57 @@
+# Virtual environment
 venv/
+env/
+.env
+.env.*
+
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
 *.so
 *.egg-info/
-.env
+*.egg
+build/
+dist/
+
+# ML models & artifacts
+models/checkpoints/
+*.pth
+*.h5
+*.pkl
+*.joblib
+*.faiss
+
+# Data
+data/raw/
+data/processed/
+data/embeddings/
+ml-1m/
+*.parquet
+*.csv
+
+# Logs
+logs/
+*.log
+
+# Feature store
+feature_store/
+
+# IDE
+.vscode/
+.idea/
+*.swp
 .DS_Store
+
+# Docker
+.dockerignore
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Git commit plan (not part of repo)
+GIT_COMMIT_PLAN.md
